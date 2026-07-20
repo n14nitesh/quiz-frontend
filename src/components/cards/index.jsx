@@ -51,8 +51,7 @@ export default function Cards({title,discription, button, imgUrl,id}) {
 
 
             </ul>
-        
-            
+    
 
 
         </div>
