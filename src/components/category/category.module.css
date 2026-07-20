@@ -1,0 +1,30 @@
+.category{
+    width: 100%;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.category ul{
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+}
+
+.category ul li{
+    list-style: none;
+}
+
+.category ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.category ul li a img{
+    width: 34px;
+    height: 34px;
+}

@@ -1,0 +1,62 @@
+.recentPublished{
+    width: 100%;
+}
+.recentPublished ul{
+    display: flex;
+    list-style: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    overflow-x: scroll;
+    overflow-y: hidden;
+}
+
+.quizCard {
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.quizinfo{
+    display: flex;
+    gap: 15px;
+    margin: 8px 0;
+}
+
+.imgWrapper{
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    background: #000;
+}
+
+.playButton{
+    width: 120px;
+    height: 48px;
+    border-radius: 50px;
+    background: tomato;
+    color: #fff;
+    border: 0px solid #fff;
+    position: absolute;
+    top: calc(50% - 24px);
+    left:calc(50% - 60px);
+    display: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.imgWrapper:hover .playButton{
+    display: block;
+}
+
+.imgWrapper:hover img{
+    opacity: 0.5;
+}
+
+.ratings{
+    color: orange;
+    margin-right: 4px;
+}

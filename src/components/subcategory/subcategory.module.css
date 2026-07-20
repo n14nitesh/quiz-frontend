@@ -1,0 +1,23 @@
+.subcategory{
+    display: flex;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+.link{
+    display: flex;
+    align-items: center;
+    background-color: #eee;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #000;
+    margin-right: 8px;
+    text-align: center;
+    border-radius: 50px;
+
+}
+.link img{
+    margin-right: 4px;
+    width: 20px;
+    height: 20px;
+}

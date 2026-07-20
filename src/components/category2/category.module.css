@@ -1,0 +1,19 @@
+.category{
+    background: red;
+}
+
+.blue{
+    background: blue;
+    color: white;
+}
+.blue a{
+    color: white;
+    text-decoration: none;
+}
+
+.pink{
+    background: pink;
+}
+.green{
+    background: green;
+}

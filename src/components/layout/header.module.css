@@ -1,0 +1,14 @@
+.header{
+   
+    width: 100%;
+    background: #000;
+}
+
+.headerInner{
+ display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    color: #38c6ff;
+}
